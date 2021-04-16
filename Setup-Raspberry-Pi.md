@@ -1,5 +1,9 @@
-# Step 1: .env file
+# Step 0: prerequisites
+- [Install Docker](https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/)
+- Install [pip](https://www.raspberrypi.org/documentation/linux/software/python.md) and [Docker Compose](https://docs.docker.com/compose/install/#install-using-pip)
+- Install git (```sudo apt-get install git```)
 
+# Step 1: .env file
 - Download the .env.example and rename it to .env
 - Customize the .env file:
   - PUID = The ID of the user that you'd like to assign to the to-be-downloaded-files
