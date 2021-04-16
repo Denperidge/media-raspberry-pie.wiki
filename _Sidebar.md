@@ -1,0 +1,6 @@
+- [Home](home)
+- [Disclaimers](Disclaimers)
+- [Optional Raspberry Pi setup](Optional-Raspberry-Pi-setup)
+- [Setup pt. 1 (Raspberry Pi)](setup-raspberry-pi)
+- [Setup pt. 2 (Transcoder)](setup-transcoder)
+- [Finished!](finished)
