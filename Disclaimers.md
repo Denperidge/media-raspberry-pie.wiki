@@ -1,4 +1,4 @@
-# Don't sue me disclaimer
+# Read and accept this before continuing
 Different countries are different levels of strict on piracy. So following this tutorial does mean that you'll have to accept the risks that come with doing this. And please, support official releases if you have the chance. If you can easily get Netflix, and it houses the shows you want to watch, just don't pirate.
 
 # Ethics disclaimer
