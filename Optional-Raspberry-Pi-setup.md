@@ -1,4 +1,4 @@
-** Note, this is all optional!**
+**Note, this is all optional!**
 
 - Get yourself preferably desktop-GUI-less, 64bit distro on your Raspberry Pi [(Raspberry's Imager tool is my tool of choice)](https://www.raspberrypi.org/downloads/)
 - [Enhance the security](https://www.raspberrypi.org/documentation/configuration/security.md)
