@@ -14,31 +14,13 @@ I'll cut straight to the point: for context behind what I do or why I do it, loo
 # Step 0: prerequisites
 - [Install Docker](https://www.raspberrypi.org/blog/docker-comes-to-raspberry-pi/)
 - Install [pip](https://www.raspberrypi.org/documentation/linux/software/python.md) and [Docker Compose](https://docs.docker.com/compose/install/#install-using-pip)
-- Install git (```sudo apt-get install git```)
-
-# Step 1: .env file
-- Download the .env.example and rename it to .env
-- Customize the .env file:
-  - PUID = The ID of the user that you'd like to assign to the to-be-downloaded-files
-  - PGID = The ID of the group that you'd like to assign to the to-be-downloaded-files
-  - TZ = Your [TZ Timezone database name](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
-  - UMASK_SET = The umask that will be applied to downloaded files (default is 022)
-  - PORT_{SERVICE} = The port on which you'll be able to access the service
-  - MEDIA_PATH = the **absolute** path where the media-rpi will store all the created files (downloads, config, logs, scripts, and video files)
-  - TRANSCODER_PATH = The **absolute** path where the transcoder will keep the scripts to transcode
-  - PIE_IP = The static ip of your rpi (or hostname, if you customize your hosts/are running a custom DNS)
-  - PIE_PATH = If your transcoder is runnign on Linux, this should bring us to where all the media rpi shares are mounted (for example /mnt/media/ if it's mounted in /mnt/media/to-transcode and /mnt/media/logs etc)
-  - If you are using a 1st or 2nd Gen Chromecast, add CHROMECAST_GEN_1_OR_2=True to your .env file. Do NOT add this line otherwise (as adding it will disable 1080p@60fps, nevertheless how uncommon that may be)
-- Put the .env in a folder on the Raspberry Pi as well as the transcoder
-  - On the transcoder: download & run build-transcoder.sh (from the same folder as the .env)
-  - From the rpi: download & run build-raspberry.sh (from the same folder as the .env), and follow the instructions shown in it
 
 # Step 2: build
-Execute the following command in the same folder as your .env is located on the rpi
+Use the following command to download and run the setup:
 ```sh
-curl "https://raw.githubusercontent.com/Denperidge/media-raspberry-pie/master/rpi/build-raspberry.sh" > build-raspberry.sh && chmod +x build-raspberry.sh
+curl "https://raw.githubusercontent.com/Denperidge/media-raspberry-pie/master/rpi/build-raspberry.sh" > build-raspberry.sh && chmod +x build-raspberry.sh && ./build-raspberry.sh
 ```
-run build-raspberry.sh and follow the instructions provided therein. Afterwards, follow the instructions beneath.
+Afterwards, follow the instructions beneath.
 
 # Step 3: configure
 **Configure qBittorrent: direct your browser of choice to ip:8080**
