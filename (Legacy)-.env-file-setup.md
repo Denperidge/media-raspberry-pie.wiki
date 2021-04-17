@@ -1,0 +1,15 @@
+- Download the .env.example and rename it to .env
+- Customize the .env file:
+  - PUID = The ID of the user that you'd like to assign to the to-be-downloaded-files
+  - PGID = The ID of the group that you'd like to assign to the to-be-downloaded-files
+  - TZ = Your [TZ Timezone database name](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones)
+  - UMASK_SET = The umask that will be applied to downloaded files (default is 022)
+  - PORT_{SERVICE} = The port on which you'll be able to access the service
+  - MEDIA_PATH = the **absolute** path where the media-rpi will store all the created files (downloads, config, logs, scripts, and video files)
+  - TRANSCODER_PATH = The **absolute** path where the transcoder will keep the scripts to transcode
+  - PIE_IP = The static ip of your rpi (or hostname, if you customize your hosts/are running a custom DNS)
+  - PIE_PATH = If your transcoder is runnign on Linux, this should bring us to where all the media rpi shares are mounted (for example /mnt/media/ if it's mounted in /mnt/media/to-transcode and /mnt/media/logs etc)
+  - If you are using a 1st or 2nd Gen Chromecast, add CHROMECAST_GEN_1_OR_2=True to your .env file. Do NOT add this line otherwise (as adding it will disable 1080p@60fps, nevertheless how uncommon that may be)
+- Put the .env in a folder on the Raspberry Pi as well as the transcoder
+  - On the transcoder: download & run build-transcoder.sh (from the same folder as the .env)
+  - From the rpi: download & run build-raspberry.sh (from the same folder as the .env), and follow the instructions shown in it
